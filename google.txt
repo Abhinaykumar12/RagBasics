@@ -1,0 +1,2 @@
+Alphabet and Google Overview
+Google was founded in 1998 by Larry Page and Sergey Brin while they were Ph.D. students at Stanford University. The company's initial algorithm, PageRank, determined the relevance of a website by the number of pages, and the importance of those pages, that linked back to the original site.

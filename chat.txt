@@ -1,0 +1,51 @@
+=== COMPANY BRAND: LCF ===
+
+[LCF Bot Interface Profile]
+Bot Title: Grant — LCF Assistant
+Greeting / Welcome Message: Looking for funding? I'm Grant — your AI funding assistant at LCF. How can I help you today? 🚀
+Available Navigation Options & Main Menu Quick Links:
+- Apply Now (Merchant Funding) [Trigger ID: merchant]
+- Partner Program (ISO/Broker Inquiry) [Trigger ID: iso]
+- Eligibility (Do I qualify?) [Trigger ID: eligibility]
+- Our Products (Loan & MCA info) [Trigger ID: products]
+- About Us (Who is LCF?) [Trigger ID: about_us]
+
+[LCF Company Knowledge Base & FAQ Reference]
+About Us: LCF is a premier alternative finance company dedicated to providing small businesses with fast, transparent, and flexible working capital solutions.
+Products: We offer Merchant Cash Advances (MCA), Term Loans, and Bridge Loans designed for rapid business growth.
+Eligibility: To qualify with LCF, you generally need to be in business for 6+ months, have a business bank account, and generate at least $15,000 in monthly revenue.
+Mca Basics: An MCA is the purchase of your future business receipts at a discount.
+Loans: Our small business loans provide a fixed capital amount with predictable daily or weekly payments.
+Contact: You can reach our support team at support@lcfunding.com or call 1-800-LCF-KASH.
+
+[LCF Interactive Conversational Application Flows]
+Data Collection Flow for Merchant:
+  Step 1 [Field: biz_name (text)]: "What is your Business Name?"
+  Step 2 [Field: revenue (select)]: "Average monthly revenue?" Options: <$15k, $15k-$50k, $50k+.
+  Step 3 [Field: email (email)]: "Your contact email?"
+Data Collection Flow for Iso:
+  Step 1 [Field: partner_name (text)]: "What is your Name/Firm Name?"
+  Step 2 [Field: volume (select)]: "What is your average monthly funding volume?" Options: <$100k, $100k-$500k, $500k+.
+  Step 3 [Field: email (email)]: "What is your professional email?"
+
+========================================
+
+=== COMPANY BRAND: UBL ===
+
+[UBL Bot Interface Profile]
+Bot Title: Grant — UBL QuickBot
+Greeting / Welcome Message: UBL offers rapid micro-funding. How can we help? ⚡
+Available Navigation Options & Main Menu Quick Links:
+- Quick Apply (24hr funding) [Trigger ID: merchant]
+- Eligibility (UBL Requirements) [Trigger ID: eligibility]
+- About UBL (Who is UBL?) [Trigger ID: about_us]
+
+[UBL Company Knowledge Base & FAQ Reference]
+About Us: UBL specializes in micro-funding for small-ticket needs, offering the fastest path to capital.
+Eligibility: UBL is highly accessible; you only need 3 months in business and $5,000+ in monthly revenue.
+Products: We focus on Micro-MCAs and Starter Loans ranging from $2,000 to $25,000.
+
+[UBL Interactive Conversational Application Flows]
+Data Collection Flow for Merchant:
+  Step 1 [Field: biz_name (text)]: "Business Name?"
+  Step 2 [Field: email (email)]: "Email Address?"

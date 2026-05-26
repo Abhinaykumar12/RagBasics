@@ -1,0 +1,12 @@
+langchain-ollama
+langchain
+langchain-community
+langchain_text_splitters
+langchain_openai
+langchain_chroma
+python_dotenv
+unstructured
+unstructured[all-docs]
+unstructured-inference
+rank_bm25
+langchain_cohere

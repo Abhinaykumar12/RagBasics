@@ -1,0 +1,4 @@
+Microsoft Corporate Milestones
+Microsoft was originally founded as "Micro-Soft" (a portmanteau of microcomputer and software) before it became Microsoft.
+The company's first hardware product release was the Z-80 SoftCard in 1980, which allowed the Apple II to run the CP/M operating system.
+In 2018, Microsoft completed the acquisition of GitHub for $7.5 billion in an all-stock deal to bolster its developer tool ecosystem.

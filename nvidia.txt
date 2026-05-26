@@ -1,0 +1,3 @@
+﻿NVIDIA Corporation History
+NVIDIA's first graphics accelerator was called the NV1, released in 1995. It was unique because it used quadratic surfaces for rendering instead of the more common triangles.
+In 2011, NVIDIA acquired Icera to enter the mobile processor market. Icera was a UK-based developer of soft-modem technology for phones and tablets.

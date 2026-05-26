@@ -1,0 +1,2 @@
+﻿SpaceX Exploration and Recovery
+SpaceX revolutionized rocket science with its autonomous spaceport drone ships (ASDS). The drone ship that achieved the first successful sea landing of a Falcon 9 first stage was named 'Of Course I Still Love You' (OCISLY). This historic landing occurred in April 2016 during the CRS-8 mission.
